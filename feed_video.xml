@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:11:13 +0000</lastBuildDate>
     <item>
       <title>JW Broadcasting—November 2026</title>
       <link>https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4</link>
@@ -127,6 +127,21 @@
       <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/5af13b8/1/o/jwbvod26_E_51_r360P.mp4</guid>
       <enclosure url="https://cfp2.jw-cdn.org/a/5af13b8/1/o/jwbvod26_E_51_r360P.mp4" length="19376396" type="video/mp4"/>
       <pubDate>Sat, 28 Nov 2026 01:30:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rejoicing in “the Works of His Hands”</title>
+      <link>https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4</link>
+      <description>Rejoicing in “the Works of His Hands”</description>
+      <content:encoded><![CDATA[
+            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/jwb-145/univ/art/jwb-145_univ_wss_07_lg.jpg">
+                <source src="https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4" type="video/mp4">
+                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4">Baixar Vídeo</a>
+            </video>
+            <br><br>
+            <b>⏳ Duração:</b> 5m 8s<br>]]></content:encoded>
+      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4</guid>
+      <enclosure url="https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4" length="28347356" type="video/mp4"/>
+      <pubDate>Tue, 01 Dec 2026 01:21:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
