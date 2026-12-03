@@ -7,22 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:17:48 +0000</lastBuildDate>
-    <item>
-      <title>JW Broadcasting—November 2026</title>
-      <link>https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4</link>
-      <description>JW Broadcasting—November 2026</description>
-      <content:encoded><![CDATA[
-            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/jwb-143/univ/art/jwb-143_univ_wss_01_lg.jpg">
-                <source src="https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4" type="video/mp4">
-                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4">Baixar Vídeo</a>
-            </video>
-            <br><br>
-            <b>⏳ Duração:</b> 1h 0m 0s<br>]]></content:encoded>
-      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4</guid>
-      <enclosure url="https://cfp2.jw-cdn.org/a/33759d/1/o/jwb-143_E_01_r360P.mp4" length="176546993" type="video/mp4"/>
-      <pubDate>Mon, 02 Nov 2026 16:24:21 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 22:56:03 +0000</lastBuildDate>
     <item>
       <title>Our Planet Will Survive!</title>
       <link>https://cfp2.jw-cdn.org/a/107b7e4/2/o/ebtv_E_14_r360P.mp4</link>
