@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:20:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:05:52 +0000</lastBuildDate>
     <item>
       <title>Our Planet Will Survive!</title>
       <link>https://cfp2.jw-cdn.org/a/107b7e4/2/o/ebtv_E_14_r360P.mp4</link>
@@ -127,6 +127,36 @@
       <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4</guid>
       <enclosure url="https://cfp2.jw-cdn.org/a/3013ce2/1/o/jwb-145_E_07_r360P.mp4" length="28347356" type="video/mp4"/>
       <pubDate>Tue, 01 Dec 2026 01:21:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>JW Broadcasting—December 2026: 160th Gilead Graduation</title>
+      <link>https://cfp2.jw-cdn.org/a/5bf6fd/1/o/jwb-144_E_01_r360P.mp4</link>
+      <description>JW Broadcasting—December 2026: 160th Gilead Graduation</description>
+      <content:encoded><![CDATA[
+            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/jwb-144/univ/art/jwb-144_univ_wss_01_lg.jpg">
+                <source src="https://cfp2.jw-cdn.org/a/5bf6fd/1/o/jwb-144_E_01_r360P.mp4" type="video/mp4">
+                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/5bf6fd/1/o/jwb-144_E_01_r360P.mp4">Baixar Vídeo</a>
+            </video>
+            <br><br>
+            <b>⏳ Duração:</b> 1h 27m 6s<br>]]></content:encoded>
+      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/5bf6fd/1/o/jwb-144_E_01_r360P.mp4</guid>
+      <enclosure url="https://cfp2.jw-cdn.org/a/5bf6fd/1/o/jwb-144_E_01_r360P.mp4" length="264851742" type="video/mp4"/>
+      <pubDate>Mon, 07 Dec 2026 16:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Become Jehovah’s Friend Preview: Do Not Be Afraid</title>
+      <link>https://cfp2.jw-cdn.org/a/04d85c5/1/o/pk_E_062_r360P.mp4</link>
+      <description>Become Jehovah’s Friend Preview: Do Not Be Afraid</description>
+      <content:encoded><![CDATA[
+            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/501600177/univ/art/501600177_univ_wss_lg.jpg">
+                <source src="https://cfp2.jw-cdn.org/a/04d85c5/1/o/pk_E_062_r360P.mp4" type="video/mp4">
+                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/04d85c5/1/o/pk_E_062_r360P.mp4">Baixar Vídeo</a>
+            </video>
+            <br><br>
+            <b>⏳ Duração:</b> 1m 26s<br>]]></content:encoded>
+      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/04d85c5/1/o/pk_E_062_r360P.mp4</guid>
+      <enclosure url="https://cfp2.jw-cdn.org/a/04d85c5/1/o/pk_E_062_r360P.mp4" length="4485294" type="video/mp4"/>
+      <pubDate>Mon, 07 Dec 2026 19:47:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
