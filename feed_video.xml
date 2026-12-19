@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:18:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:12:37 +0000</lastBuildDate>
     <item>
       <title>Michael E. Banks: Understanding Bible Prophecy Strengthens Our Faith (Dan. 2:31-33)</title>
       <link>https://cfp2.jw-cdn.org/a/0cf3c79/1/o/jwbvod26_E_50_r360P.mp4</link>
@@ -127,6 +127,36 @@
       <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/d3196ed/1/o/ebtv_E_15_r360P.mp4</guid>
       <enclosure url="https://cfp2.jw-cdn.org/a/d3196ed/1/o/ebtv_E_15_r360P.mp4" length="9454409" type="video/mp4"/>
       <pubDate>Thu, 17 Dec 2026 13:27:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nicholas Ahladis: Keys to Effective Training (2 Tim. 2:24)</title>
+      <link>https://cfp2.jw-cdn.org/a/8c39db2/1/o/jwbvod26_E_54_r360P.mp4</link>
+      <description>Nicholas Ahladis: Keys to Effective Training (2 Tim. 2:24)</description>
+      <content:encoded><![CDATA[
+            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/jwbvod26/univ/art/jwbvod26_univ_wss_54_lg.jpg">
+                <source src="https://cfp2.jw-cdn.org/a/8c39db2/1/o/jwbvod26_E_54_r360P.mp4" type="video/mp4">
+                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/8c39db2/1/o/jwbvod26_E_54_r360P.mp4">Baixar Vídeo</a>
+            </video>
+            <br><br>
+            <b>⏳ Duração:</b> 9m 49s<br>]]></content:encoded>
+      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/8c39db2/1/o/jwbvod26_E_54_r360P.mp4</guid>
+      <enclosure url="https://cfp2.jw-cdn.org/a/8c39db2/1/o/jwbvod26_E_54_r360P.mp4" length="21717359" type="video/mp4"/>
+      <pubDate>Fri, 18 Dec 2026 15:19:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>M. Stephen Lett: Young Ones—Don’t Be Duped by the Devil (Ps. 119:9)</title>
+      <link>https://cfp2.jw-cdn.org/a/f3b3844/1/o/jwbvod26_E_49_r360P.mp4</link>
+      <description>M. Stephen Lett: Young Ones—Don’t Be Duped by the Devil (Ps. 119:9)</description>
+      <content:encoded><![CDATA[
+            <video controls preload="metadata" style="width:100%; max-width:100%; border-radius: 8px;" poster="https://cms-imgp.jw-cdn.org/img/p/jwbvod26/univ/art/jwbvod26_univ_wss_49_lg.jpg">
+                <source src="https://cfp2.jw-cdn.org/a/f3b3844/1/o/jwbvod26_E_49_r360P.mp4" type="video/mp4">
+                Seu leitor RSS não suporta reprodução de vídeo. <a href="https://cfp2.jw-cdn.org/a/f3b3844/1/o/jwbvod26_E_49_r360P.mp4">Baixar Vídeo</a>
+            </video>
+            <br><br>
+            <b>⏳ Duração:</b> 10m 33s<br>]]></content:encoded>
+      <guid isPermaLink="false">https://cfp2.jw-cdn.org/a/f3b3844/1/o/jwbvod26_E_49_r360P.mp4</guid>
+      <enclosure url="https://cfp2.jw-cdn.org/a/f3b3844/1/o/jwbvod26_E_49_r360P.mp4" length="25218751" type="video/mp4"/>
+      <pubDate>Fri, 18 Dec 2026 15:19:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
